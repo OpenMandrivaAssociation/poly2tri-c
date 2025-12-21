@@ -18,6 +18,11 @@ Url:		https://code.google.com/p/poly2tri-c/
 Source0:	%{name}-%{version}.tar.xz
 Patch0:		poly2tri-c-0.1.0-compilefix.patch
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	pcre-devel
 BuildRequires:	pkgconfig(glib-2.0)
 

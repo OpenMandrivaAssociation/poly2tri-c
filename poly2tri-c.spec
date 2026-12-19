@@ -9,7 +9,7 @@ Summary:	Fast and powerful library for computing 2D constrained Delaunay triangu
 Name:		poly2tri-c
 Version:	0.1.0
 %define	gitdate	20141115
-Release:	%{?gitdate:0.%{gitdate}.}2
+Release:	%{?gitdate:0.%{gitdate}.}3
 Group:		System/Libraries
 License:	BSD 3-Clause License
 Url:		https://code.google.com/p/poly2tri-c/
